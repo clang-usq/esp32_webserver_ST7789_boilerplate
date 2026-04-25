@@ -100,3 +100,4 @@ Those files are stored in the repository under `assets/` and are expected to be 
 - The UI update task runs every 5 seconds.
 - The code is structured as a prototype rather than a finished production application.
 - This repo is focused on validating the display pipeline and dashboard layout before integrating the live webserver data path.
+![Prototype Screen](potential_screen_ESP32_webserver.jpg)
